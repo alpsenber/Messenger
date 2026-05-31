@@ -20,8 +20,9 @@
 - shared - общие модули: протокол, утилиты
 ## Запуск
 ### 1. Установить зависимости
-python server/server.py
+pip install PySide6
 ### 2. Запустить сервер
+python server/server.py
 Сервер запускается на 127.0.0.1:5000
 ### 3. Запустить клиент
 python client/main.py
