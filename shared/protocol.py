@@ -1,0 +1,10 @@
+class MessageType:
+    CONNECT = "connect"
+    CONNECT_OK = "connect_ok"
+    MESSAGE = "message"
+    GET_USERS = "get_users"
+    USER_LIST = "user_list"
+    GET_HISTORY = "get_history"
+    HISTORY = "history"
+    SYSTEM = "system"
+    ERROR = "error"
